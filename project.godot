@@ -1,0 +1,24 @@
+; Engine configuration file.
+; Rice Terraces - a Godot 4 mountainside terrace management game.
+
+config_version=5
+
+[application]
+
+config/name="Rice Terraces"
+config/description="Create and maintain an Asian rice terrace on the side of a mountain: plant the forest at the top, build the village below it, step terraces down the slope, and run the canal water down every step to the pond at the bottom."
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.2", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
